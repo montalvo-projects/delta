@@ -1,0 +1,52 @@
+# pastas e arquivos que NÃO vão para o GitHub
+
+# ambiente virtual e caches
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec.bak
+
+# executáveis e pacotes grandes (vão nas Releases, não no repositório)
+dist/
+pacote_delta/
+Delta.zip
+deploy_delta_gestor.zip
+
+# SEUS DADOS PESSOAIS — nunca sobem
+config.json
+config.json.bak*
+contatos.json
+historico.json
+memory.json
+resumo_conversa.json
+lembretes.json
+rotinas.json
+agendamentos.json
+treino.json
+modelos_contrato.json
+delta.log
+acoes.log
+jarvis.log
+backups/
+contratos_gerados/
+dados/
+.assinatura_codigo/
+
+# chaves e segredos
+.env
+*.key
+*.pem
+segredos.json
+
+# imagens e capturas de teste
+*.png
+!mobile/icone.png
+*.log
+b*_out.txt
+b*_err.txt
+
+# sistema
+Thumbs.db
+desktop.ini
