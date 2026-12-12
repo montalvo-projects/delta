@@ -11,6 +11,21 @@ pasta dele, não na nuvem.
 
 ---
 
+## Baixar e instalar
+
+**Não precisa instalar nada nem saber programar.** Baixe o ZIP pronto e pronto:
+
+### ⬇ [Baixar o Delta 2.0 (Windows)](https://github.com/montalvo-projects/delta/releases/download/v2.0/Delta.zip)
+
+1. Baixe o arquivo e **extraia** numa pasta só dele (ex.: `C:\Users\SEU_NOME\Delta`). Não abra o
+   exe de dentro do ZIP.
+2. Abra o `Delta.exe` — a primeira abertura demora uns 40 segundos.
+3. A janela de boas-vindas pede a sua chave gratuita da Groq e explica o passo a passo na tela.
+
+Todas as versões ficam em [Releases](https://github.com/montalvo-projects/delta/releases).
+
+---
+
 ## Como começar
 
 1. Coloque o `Delta.exe` numa pasta só dele (por exemplo `C:\Users\SEU_NOME\Delta`). **Não abra de
