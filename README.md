@@ -335,6 +335,15 @@ Delta antes de compilar (o exe aberto trava o arquivo). Se o exe sair sem as sua
 
 ---
 
+## Licença
+
+MIT — você pode usar, copiar, modificar e distribuir o Delta, inclusive comercialmente, desde que
+mantenha o aviso de copyright. O software é fornecido como está, sem garantia.
+
+Veja o arquivo [LICENSE](LICENSE) para o texto completo.
+
+---
+
 ## Aviso
 
 As chaves de API são suas e ficam só na sua máquina — o `.gitignore` deste repositório impede que
