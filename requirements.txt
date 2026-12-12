@@ -1,0 +1,32 @@
+# Delta — dependências do desktop
+# instale com:  .venv\Scripts\pip install -r requirements.txt
+
+# interface e sistema
+Pillow
+pyautogui
+pyperclip
+pystray
+pywin32
+
+# voz: reconhecimento e fala
+faster-whisper
+sounddevice
+numpy
+edge-tts
+
+# inteligência artificial (APIs gratuitas)
+requests
+
+# busca e download
+ddgs
+duckduckgo_search
+yt-dlp
+
+# documentos
+python-docx
+pypdf
+PyPDF2
+PyMuPDF
+
+# empacotar o executável
+pyinstaller
