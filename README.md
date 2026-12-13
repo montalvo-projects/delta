@@ -15,7 +15,11 @@ pasta dele, não na nuvem.
 
 **Não precisa instalar nada nem saber programar.** Baixe o ZIP pronto e pronto:
 
-### ⬇ [Baixar o Delta 2.0 (Windows)](https://github.com/montalvo-projects/delta/releases/download/v2.0/Delta.zip)
+### ⬇ [Baixar o Delta 2.0 — ZIP completo](https://github.com/montalvo-projects/delta/releases/download/v2.0/Delta.zip)
+### ⬇ [Baixar só o Delta.exe](https://github.com/montalvo-projects/delta/releases/download/v2.0/Delta.exe)
+
+O ZIP já vem com o exe, o ícone, a configuração padrão e o LEIA-ME — é o mais seguro para quem vai
+testar. O `Delta.exe` sozinho serve se você já tem a pasta montada.
 
 1. Baixe o arquivo e **extraia** numa pasta só dele (ex.: `C:\Users\SEU_NOME\Delta`). Não abra o
    exe de dentro do ZIP.
